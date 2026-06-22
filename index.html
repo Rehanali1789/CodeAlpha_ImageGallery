@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery — Premium Gallery</title>
+  <link rel="icon" type="image/png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROppyO-4uSdmVo1elNs57G4eRdzESBj4Y5o0R98Odv6Q&s=10" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="dark">
+
+  <!-- ── LOADER ── -->
+  <div id="loader">
+    <div class="loader-box">
+      <div class="loader-ring"></div>
+      <p class="loader-label">Image Gallery</p>
+    </div>
+  </div>
+
+  <!-- ── HEADER ── -->
+  <header id="header">
+    <div class="nav">
+      <div class="logo">Image<span> Gallery</span></div>
+      <div class="nav-right">
+        <button id="theme-btn" aria-label="Toggle theme">☀️</button>
+        <button id="layout-btn" aria-label="Toggle layout" title="Switch layout">⊞</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-orbs">
+      <div class="orb o1"></div>
+      <div class="orb o2"></div>
+      <div class="orb o3"></div>
+    </div>
+    <div class="hero-body">
+      <h1>Capture the <span class="grad-text">Moment</span></h1>
+      <p>A curated collection of stunning visuals from around the world.</p>
+      <button class="hero-cta" id="explore-btn">Explore Gallery</button>
+    </div>
+    <div class="scroll-arrow">↓</div>
+  </section>
+
+  <!-- ── GALLERY ── -->
+  <section id="gallery">
+
+    <!-- Search — centred -->
+    <div class="search-row">
+      <div class="search-box">
+        <span class="s-icon">🔍</span>
+        <input id="search" type="text" placeholder="Search images…" autocomplete="off" />
+        <button id="search-clear" aria-label="Clear">✕</button>
+      </div>
+      <span id="counter" class="counter">0 images</span>
+    </div>
+
+    <!-- Filters -->
+    <div class="filter-row" role="group" aria-label="Category filters">
+      <button class="f-btn active" data-cat="all">All</button>
+      <button class="f-btn" data-cat="nature">Nature</button>
+      <button class="f-btn" data-cat="cars">Cars</button>
+      <button class="f-btn" data-cat="animals">Animals</button>
+      <button class="f-btn" data-cat="technology">Technology</button>
+      <button class="f-btn" data-cat="travel">Travel</button>
+    </div>
+
+    <!-- Grid -->
+    <div id="grid" class="grid"></div>
+    <p id="no-results" class="no-results hide">No images found.</p>
+
+  </section>
+
+  <!-- ── LIGHTBOX ── -->
+  <div id="lightbox" class="lightbox hide" role="dialog" aria-modal="true">
+    <div class="lb-backdrop"></div>
+    <div class="lb-wrap">
+      <button class="lb-close" id="lb-close">✕</button>
+      <button class="lb-prev"  id="lb-prev">&#8249;</button>
+      <button class="lb-next"  id="lb-next">&#8250;</button>
+      <div class="lb-img-box">
+        <img id="lb-img" src="" alt="" />
+        <button class="lb-dl" id="lb-dl" title="Download">⬇ Download</button>
+      </div>
+      <div class="lb-meta">
+        <h2 id="lb-title"></h2>
+        <span id="lb-cat" class="lb-badge"></span>
+        <span id="lb-num" class="lb-num"></span>
+      </div>
+      <div class="lb-dots" id="lb-dots"></div>
+    </div>
+  </div>
+
+  <!-- ── BACK TO TOP ── -->
+  <button id="top-btn" class="top-btn hide" aria-label="Back to top">↑</button>
+
+  <footer><p>© 2026 Image Gallery · Crafted with ♥</p></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
